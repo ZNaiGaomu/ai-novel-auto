@@ -1,0 +1,46 @@
+# Runtime data — contains API keys, books, usage logs
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local working copies, user books, binaries
+AI小说工作站/
+*.exe
+*.zip
+*.7z
+*.rar
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Logs / OS / IDE
+*.log
+*.corrupt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

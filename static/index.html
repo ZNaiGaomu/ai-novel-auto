@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 小说工作站 v1.0</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="logo">✒️ AI 小说工作站<span class="ver">v1.0</span></div>
+    <div class="book-picker">
+      <label>当前书籍</label>
+      <select id="globalBook"></select>
+      <button class="btn ghost small" id="btnGlobalSearch" style="width:100%;margin-top:8px">🔍 全书搜索</button>
+      <button class="btn ghost small" id="btnInbox" style="width:100%;margin-top:6px">📥 灵感箱</button>
+    </div>
+    <nav id="nav">
+      <div class="nav-sec">常用</div>
+      <button data-page="home" class="active">🏠 工作台</button>
+      <button data-page="writer">✍️ 写作台</button>
+      <button data-page="books">📚 书架</button>
+      <button data-page="plans">🗺 规划板</button>
+      <div class="nav-sec">创作工具</div>
+      <button data-page="materials">🗂 素材库</button>
+      <button data-page="corpus">📖 学习中心</button>
+      <button data-page="brainstorm">💡 头脑风暴</button>
+      <button data-page="knowledge">🧠 资料理解</button>
+      <button data-page="queue">⏳ 批量任务</button>
+      <div class="nav-sec">系统</div>
+      <button data-page="templates">🧩 模板库</button>
+      <button data-page="stats">📊 统计</button>
+      <button data-page="config">⚙️ 配置中心</button>
+      <button data-page="help">❓ 使用手册</button>
+      <button id="navToggle" title="折叠/展开侧栏">⇤ 折叠</button>
+    </nav>
+    <div class="theme-box">
+      <div class="row-mini">
+        <span class="lbl">外观</span>
+        <button class="mode-btn" id="btnThemeMode">🌙 深色</button>
+      </div>
+      <div class="row-mini">
+        <span class="lbl">强调色</span>
+        <div class="accent-dots" id="accentDots"></div>
+      </div>
+    </div>
+    <div class="sidebar-foot">100% 本地运行 · 数据保存于 data/<br><kbd>Ctrl</kbd>+<kbd>S</kbd> 保存章节</div>
+  </aside>
+  <main id="main"></main>
+</div>
+<div id="toast-box"></div>
+<div id="modal-root"></div>
+<script src="/static/js/api.js"></script>
+<script src="/static/js/ui.js"></script>
+<script src="/static/js/page_home.js"></script>
+<script src="/static/js/page_books.js"></script>
+<script src="/static/js/page_writer.js"></script>
+<script src="/static/js/page_materials.js"></script>
+<script src="/static/js/page_plans.js"></script>
+<script src="/static/js/page_brainstorm.js"></script>
+<script src="/static/js/page_corpus.js"></script>
+<script src="/static/js/page_knowledge.js"></script>
+<script src="/static/js/page_queue.js"></script>
+<script src="/static/js/page_templates.js"></script>
+<script src="/static/js/page_stats.js"></script>
+<script src="/static/js/page_config.js"></script>
+<script src="/static/js/page_help.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
